@@ -1,0 +1,8 @@
+broker-optout-ledger — status as of 2026-12-01
+broker                   jurisdiction sent         due          state
+Acme Data                ccpa         2026-10-01   2026-11-15   OVERDUE
+EuroList                 gdpr         2026-11-20   2026-12-20   WAITING
+MapleMetrics             pipeda       2026-11-01   2026-12-01   DONE
+QuietBroker              generic      -            -            NOT SENT
+
+4 broker(s), 1 overdue.

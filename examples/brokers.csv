@@ -1,0 +1,5 @@
+broker,contact,jurisdiction,sent_date,status
+Acme Data,privacy@acme.example,ccpa,2026-10-01,sent
+EuroList,privacy@eurolist.example,gdpr,2026-11-20,sent
+MapleMetrics,privacy@maple.example,pipeda,2026-11-01,confirmed
+QuietBroker,privacy@quiet.example,generic,,not_sent
